@@ -1,77 +1,43 @@
+[![Download Latest Release](https://img.shields.io/badge/Download-Latest_Release-orange?style=for-the-badge&logo=github)](https://github.com/rittermod/FS25_AdjustImplementSpeed/releases/latest/download/FS25_AdjustImplementSpeed.zip)
+
 # Adjust Implement Speed
 
-> [!IMPORTANT]
-> This is a proof of concept experiment. There is no knowing if or when this will become a "proper" mod.
+Adjust the working speed limits of your implements on the fly while driving. Push past the default limits or slow down for precision work.
 
-Adjust the working speed limits of your implements on the fly while driving. Push past default limits or fine-tune for precision work.
-
-Tired of implements capping your vehicle at crawling speeds? AdjustImplementSpeed lets you increase or decrease the working speed limit of any attached implement in real time - no shop visits, no restarts. Includes an antigravity mode that bypasses physics-based speed penalties like PowerConsumer drag force.
-
-> **Note:** This is a proof of concept experiment. Features and keybindings may change. Singleplayer only. Speed adjustments are not saved - they reset when you reload the map.
+Tired of implements holding your tractor to a crawl? Adjust Implement Speed raises or lowers the working speed limit of your attached implements while you drive - no shop visits, no restarts. An antigravity mode also removes implement drag and the speed penalty some implements get behind a weaker tractor.
 
 ## Features
 
-- Increase or decrease implement working speed in 1 km/h steps (RightShift+1 / RightShift+2)
-- Reset speed and antigravity to defaults (RightShift+3)
-- Toggle antigravity mode to bypass physics-based speed penalties (RightShift+0)
-- Status line in F1 help panel shows current working speed and antigravity state
-- Respects player's unit preference (km/h or mph)
-- Keybindings appear automatically when your vehicle has speed-limited implements attached
-- Works while AI worker is driving
-- Adjusts all attached implements simultaneously
+- Raise or lower the working speed limit in 1 km/h steps (RightShift+1 / RightShift+2)
+- Adjusts all attached implements at once
+- Antigravity mode removes implement drag and power-based speed penalties (RightShift+0)
+- Reset the speed and antigravity to the defaults (RightShift+3)
+- The F1 help panel shows the speed limit you set and whether antigravity is on
+- Shows the speed in your chosen unit, km/h or mph
+- The keys appear in the F1 help panel only when an attached implement has a speed limit
+- Works while an AI worker drives
+- Rebind the keys in the game's controls
 
-## Installation
+## Notes
 
-### From GitHub Releases
-1. Download the latest release from [Releases](https://github.com/rittermod/FS25_AdjustImplementSpeed/releases)
-2. Place the `.zip` file in your mods folder:
-   - **Windows**: `%USERPROFILE%\Documents\My Games\FarmingSimulator2025\mods\`
-   - **macOS**: `~/Library/Application Support/FarmingSimulator2025/mods/`
-3. Enable the mod in-game
+- A proof of concept: features and keys may change
+- Adjusts attached implements only: a self-propelled machine's own speed limit stays as it is
+- Speed changes and antigravity are not saved: they reset when you load the savegame again
+- AI mods with their own speed setting, such as Courseplay, drive no faster than that setting
+- Singleplayer only
 
-### Manual Installation
-1. Clone or download this repository
-2. Copy the `AdjustImplementSpeed` folder to your mods folder
-3. Enable the mod in-game
+## Changelog
 
-## Usage
+See [CHANGELOG.md](CHANGELOG.md).
 
-Enter a vehicle with implements attached. The keybindings appear in the F1 help menu.
+## Keyboard Shortcuts
 
-### Keyboard Shortcuts
 | Key | Action |
 |-----|--------|
 | RightShift + 1 | Increase working speed |
 | RightShift + 2 | Decrease working speed |
 | RightShift + 3 | Reset speed and antigravity to defaults |
 | RightShift + 0 | Toggle antigravity mode |
-
-Speed adjustments are applied in 1 km/h increments. Antigravity mode bypasses power-based speed reductions and implement drag force.
-
-## Limitations
-
-- Only works on towed/attached implements, not self-propelled work vehicles
-- Speed adjustments reset on map reload
-- Other mods (e.g. Courseplay) may set their own speed limits that override adjustments
-- Singleplayer only
-
-## Compatibility
-
-- **Game Version**: Farming Simulator 25
-- **Multiplayer**: Not Supported
-- **Platform**: PC (Windows/macOS)
-
-## Changelog
-
-See [CHANGELOG.md](CHANGELOG.md).
-
-## License
-
-This mod is provided as-is for personal use with Farming Simulator 25.
-
-## Credits
-
-- **Author**: [Ritter](https://github.com/rittermod)
 
 ## Support
 
