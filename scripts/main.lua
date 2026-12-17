@@ -70,12 +70,3 @@ local function injectIntoVehicleTypes(typeManager)
 end
 
 TypeManager.validateTypes = Utils.appendedFunction(TypeManager.validateTypes, injectIntoVehicleTypes)
-
--- =============================================================================
--- TESTING (conditional - tests are excluded from release builds)
--- =============================================================================
-
-local testRunnerPath = modDirectory .. "scripts/tests/RmTestRunner.lua"
-if fileExists(testRunnerPath) then
-    source(testRunnerPath)
-end
